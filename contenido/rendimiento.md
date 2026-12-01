@@ -1,13 +1,13 @@
 # Rendimiento de @hcarg.app
 
-Medido el 23/11/2026 a las 21:10. 39 seguidores al momento de medir.
+Medido el 30/11/2026 a las 23:51. 39 seguidores al momento de medir.
 
 `% base` es el alcance como porcentaje de tus seguidores. Por debajo de 100% la publicacion ni siquiera llego a toda tu gente; muy por encima, Instagram la mostro a desconocidos.
 
 | Fecha | Tipo | Publicacion | Alcance | % base | Guard. | Comp. | Interac. | Segs. |
 |---|---|---|---:|---:|---:|---:|---:|---:|
-| 2026-11-16 | reel | Así se ve HC ARG por dentro. | 6 | 15% | 0 | 0 | 1 | 0 |
-| 2026-11-03 | imagen | Tu historia clínica no tiene por qué vivir en … | 9 | 23% | 0 | 0 | 1 | 0 |
+| 2026-11-16 | reel | Así se ve HC ARG por dentro. | 7 | 18% | 0 | 0 | 1 | 0 |
+| 2026-11-03 | imagen | Tu historia clínica no tiene por qué vivir en … | 10 | 26% | 0 | 0 | 1 | 0 |
 | 2026-11-01 | imagen | Lo que no conviene escribir en una historia cl… | 65 | 167% | 0 | 1 | 5 | 0 |
 | 2026-10-28 | carrusel | Cinco cosas para revisar en tu consultorio aho… | 9 | 23% | 0 | 0 | 0 | 0 |
 | 2026-10-27 | imagen | Ese mensaje de WhatsApp que llega un domingo a… | 8 | 21% | 0 | 0 | 0 | 0 |
@@ -36,7 +36,7 @@ Alcance promedio por formato:
 
 - **carrusel**: 17 (8 publicaciones)
 - **imagen**: 14 (11 publicaciones)
-- **reel**: 6 (1 publicaciones)
+- **reel**: 7 (1 publicaciones)
 
 La que mas lejos llego: «Lo que no conviene escribir en una historia cl…» (imagen, 65 cuentas).
 
